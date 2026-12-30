@@ -17,11 +17,11 @@ All repositories of S64 Capital Research have been migrated to Azure DevOps sinc
 
 I’m an amateur astronomer with a passion for exploring the night sky. I use a Newtonian reflector telescope on a Dobsonian mount (203mm/1200m with focal ratio f/6) to observe planetatry and Solar System objects; and a Seestar S30 Pro for deep space objects such as nebulae, star clusters, and galaxies. Stargazing is my way of connecting with the cosmos and appreciating the vastness of our universe. Whether it’s tracking celestial events, capturing details of star clusters, or gazing at the Orion Nebula, I’m always in awe of the wonders above. Light pollution presents a challenge in my area, but it hasn’t dimmed my enthusiasm. I love sharing my experiences and learning from the vibrant community of fellow astronomers! You can find some of my observations on this [blog](https://deepspacepete.com) or on [AstroImg](https://www.astroimg.com/user/544238474388049923).
 
-| ![alt](https://static.wixstatic.com/media/b6cf92_834e0845f2a24c9f8cca3856c936ef2a~mv2.jpg) | ![alt](https://static.wixstatic.com/media/b6cf92_b597ddd943cb4b40a5aa2282ba66a9b6~mv2.jpeg) |
+| ![alt](https://static.wixstatic.com/media/b6cf92_b89d9bb69d084a5c884b3b0483125720~mv2.jpg) | ![alt](https://static.wixstatic.com/media/b6cf92_c24230d6c3954821addd453d0ef0fb90~mv2.jpg) |
 | ---- | ---- |
-| Moon | Heart Nebula |
-| ![alt](https://static.wixstatic.com/media/b6cf92_726a2e2f3a484f589d8f9190d4ea40ae~mv2.jpg) | ![alt](https://static.wixstatic.com/media/b6cf92_26f2ad6eebae4b6c8228c78ad3ffe5a8~mv2.jpeg) |
-| Double Cluster | North America Nebula |
+| Flame Nebula | California Nebula |
+| ![alt](https://static.wixstatic.com/media/b6cf92_2008b7f3e3c1415f8b1404ee245fdcb6~mv2.jpeg) | ![alt](https://static.wixstatic.com/media/b6cf92_26f2ad6eebae4b6c8228c78ad3ffe5a8~mv2.jpeg) |
+| Orion Nebula | North America Nebula |
 | ![alt](https://static.wixstatic.com/media/b6cf92_43ea788785f944189cde3cb12e8c41eb~mv2.jpeg) | ![alt](https://static.wixstatic.com/media/b6cf92_8c10f83367184f55bc8b0d00149ef1e6~mv2.jpeg) |
 | Veil Nebula | Triangulum Galaxy |
 
